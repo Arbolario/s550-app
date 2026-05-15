@@ -1,0 +1,886 @@
+{
+  "version": "5",
+  "aeronave": {
+    "matricula": "YV3226",
+    "modelo": "Cessna Citation S/II",
+    "motores": "P&W JT15D-4B (x2)",
+    "gap": "GAP N°4",
+    "departamento": "Dpto. Logístico",
+    "hvt_horas": 7288.8,
+    "hvt_ciclos": 7846,
+    "inspeccion": "Inspección Fase V",
+    "autor": "May. Edgar E. Montañez R.",
+    "escuela": "Esc. Mantenimiento N°47"
+  },
+  "reporte": {
+    "semana": 6,
+    "fecha": "2026-05-07",
+    "fechaInicio": "2026-05-04",
+    "fechaFin": "2026-05-08",
+    "hhAcumuladas": 704,
+    "jornadasTrabajadas": 23,
+    "npAcumuladas": 76
+  },
+  "sistemas": [
+    {
+      "sistemaIndex": 0,
+      "nombreSistema": "Aviónica y Navegación",
+      "totalTareas": 10,
+      "ejecutadas": 9,
+      "color": "#E65100"
+    },
+    {
+      "sistemaIndex": 1,
+      "nombreSistema": "Sistema Eléctrico",
+      "totalTareas": 16,
+      "ejecutadas": 4,
+      "color": "#00838F"
+    },
+    {
+      "sistemaIndex": 2,
+      "nombreSistema": "Tren de Aterrizaje",
+      "totalTareas": 14,
+      "ejecutadas": 2,
+      "color": "#1565C0"
+    },
+    {
+      "sistemaIndex": 3,
+      "nombreSistema": "Presurización / A·C",
+      "totalTareas": 12,
+      "ejecutadas": 1,
+      "color": "#6A1B9A"
+    },
+    {
+      "sistemaIndex": 4,
+      "nombreSistema": "Anti-Hielo (TKS)",
+      "totalTareas": 8,
+      "ejecutadas": 1,
+      "color": "#558B2F"
+    },
+    {
+      "sistemaIndex": 5,
+      "nombreSistema": "Estructura y Fuselaje",
+      "totalTareas": 20,
+      "ejecutadas": 0,
+      "color": "#1C2B4A"
+    },
+    {
+      "sistemaIndex": 6,
+      "nombreSistema": "Sistema de Combustible",
+      "totalTareas": 15,
+      "ejecutadas": 0,
+      "color": "#C8A84B"
+    },
+    {
+      "sistemaIndex": 7,
+      "nombreSistema": "Sistema Hidráulico",
+      "totalTareas": 18,
+      "ejecutadas": 2,
+      "color": "#2E7D32"
+    },
+    {
+      "sistemaIndex": 8,
+      "nombreSistema": "Motores JT15D-4B (x2)",
+      "totalTareas": 22,
+      "ejecutadas": 0,
+      "color": "#B71C1C"
+    },
+    {
+      "sistemaIndex": 9,
+      "nombreSistema": "Controles de Vuelo",
+      "totalTareas": 12,
+      "ejecutadas": 1,
+      "color": "#37474F"
+    }
+  ],
+  "jornadas": [
+    {
+      "orden": 1,
+      "fecha": "06/04/2026",
+      "avancePct": 1.2,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 0,
+      "npDia": 3,
+      "hhDia": 72,
+      "actividades": "Desmontaje de Galley. Desmontaje tapicería compartimiento delantero. Desmontaje capotas de ambos motores."
+    },
+    {
+      "orden": 2,
+      "fecha": "09/04/2026",
+      "avancePct": 1.8,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 0,
+      "npDia": 3,
+      "hhDia": 16,
+      "actividades": "Continuación desmontaje tapicería. Desmontaje arranque generador Motor N°2."
+    },
+    {
+      "orden": 3,
+      "fecha": "10/04/2026",
+      "avancePct": 2.0,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 0,
+      "npDia": 5,
+      "hhDia": 24,
+      "actividades": "Continuación desmontaje tapicería y Cockpit. Instalación arranque generador Motor N°2."
+    },
+    {
+      "orden": 4,
+      "fecha": "13/04/2026",
+      "avancePct": 2.2,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 0,
+      "npDia": 5,
+      "hhDia": 28,
+      "actividades": "Finalización desmontaje tapicería. Desmontaje ducterías A/C. Desmontaje asiento piloto."
+    },
+    {
+      "orden": 5,
+      "fecha": "14/04/2026",
+      "avancePct": 2.3,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 0,
+      "npDia": 2,
+      "hhDia": 12,
+      "actividades": "Desmontaje tapicería de la puerta. Entrega material Aeroservicios Myra C.A. — Acta N°026."
+    },
+    {
+      "orden": 6,
+      "fecha": "15/04/2026",
+      "avancePct": 2.5,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 0,
+      "npDia": 1,
+      "hhDia": 44,
+      "actividades": "Desmontaje 9 instrumentos lado RH: ADI, HSI, Baro Alt, Radio Alt, Airspeed, Radio Mag, DME, V/S, AP/FD."
+    },
+    {
+      "orden": 7,
+      "fecha": "16/04/2026",
+      "avancePct": 8.0,
+      "ejecutadasDia": 9,
+      "ejecutadasAcum": 9,
+      "npDia": 3,
+      "hhDia": 48,
+      "actividades": "Desmontaje 19 instrumentos lado LH. Tapas sistema TKS. Apertura reversibles ambos motores."
+    },
+    {
+      "orden": 8,
+      "fecha": "17/04/2026",
+      "avancePct": 8.6,
+      "ejecutadasDia": 1,
+      "ejecutadasAcum": 10,
+      "npDia": 1,
+      "hhDia": 48,
+      "actividades": "Desmontaje panel rompe circuitos. Desmontaje carenado RH arriba del plano."
+    },
+    {
+      "orden": 9,
+      "fecha": "20/04/2026",
+      "avancePct": 9.5,
+      "ejecutadasDia": 4,
+      "ejecutadasAcum": 14,
+      "npDia": 0,
+      "hhDia": 36,
+      "actividades": "Inspección caja baterías. Reemplazo filtro motor/bomba ABS. Limpieza filtro depósito freno."
+    },
+    {
+      "orden": 10,
+      "fecha": "21/04/2026",
+      "avancePct": 10.8,
+      "ejecutadasDia": 2,
+      "ejecutadasAcum": 16,
+      "npDia": 1,
+      "hhDia": 48,
+      "actividades": "Remoción bomba/filtro TKS. Desmontaje carenado fuselaje LH. Desmontaje A/C opcional."
+    },
+    {
+      "orden": 11,
+      "fecha": "22/04/2026",
+      "avancePct": 11.5,
+      "ejecutadasDia": 1,
+      "ejecutadasAcum": 17,
+      "npDia": 1,
+      "hhDia": 24,
+      "actividades": "Desmontaje batería principal. Continuación carenado RH. Desmontaje borde ataque plano LH."
+    },
+    {
+      "orden": 12,
+      "fecha": "23/04/2026",
+      "avancePct": 11.5,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 17,
+      "npDia": 2,
+      "hhDia": 32,
+      "actividades": "Desmontaje bordes de ataque planos LH y RH. Continuación desmontaje piso de cabina."
+    },
+    {
+      "orden": 13,
+      "fecha": "24/04/2026",
+      "avancePct": 11.6,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 17,
+      "npDia": 3,
+      "hhDia": 32,
+      "actividades": "Finalización desmontaje borde de ataque plano derecho. Continuación piso de cabina. Limpieza interior (aspirado). Limpieza área de trabajo y rieles de flaps y planos."
+    },
+    {
+      "orden": 14,
+      "fecha": "27/04/2026",
+      "avancePct": 12.9,
+      "ejecutadasDia": 2,
+      "ejecutadasAcum": 19,
+      "npDia": 1,
+      "hhDia": 16,
+      "actividades": "Limpieza del piso de la aeronave con alcohol. Actualización cartelera informativa. Inspección sistema reservorio de frenos y anti-skid. Chequeo operacional bloqueo de control. [HALLAZGO] 05 Jumper (Tierra) requieren reemplazo."
+    },
+    {
+      "orden": 15,
+      "fecha": "28/04/2026",
+      "avancePct": 13.6,
+      "ejecutadasDia": 1,
+      "ejecutadasAcum": 20,
+      "npDia": 3,
+      "hhDia": 32,
+      "actividades": "Reemplazo filtro línea suministro depósito de frenos. Reemplazo 04 Jumper (Tierra) deterioradas. Desmontaje ambos Alerones. Chequeo operacional drenajes de la aeronave."
+    },
+    {
+      "orden": 16,
+      "fecha": "29/04/2026",
+      "avancePct": 13.9,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 20,
+      "npDia": 3,
+      "hhDia": 40,
+      "actividades": "Desmontaje tapas actuadores Speed Brakes. Desmontaje elevador LH. Inicio desmontaje Flaps externo plano RH. Inicio desmontaje Ruder."
+    },
+    {
+      "orden": 17,
+      "fecha": "30/04/2026",
+      "avancePct": 14.0,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 20,
+      "npDia": 2,
+      "hhDia": 32,
+      "actividades": "Desmontaje elevador RH. Desmontaje Ruder."
+    },
+    {
+      "orden": 18,
+      "fecha": "04/05/2026",
+      "avancePct": 14.2,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 20,
+      "npDia": 1,
+      "hhDia": 24,
+      "actividades": "Desmontaje del Air Cycle Machine. Inicio desmontaje tapas de acceso bahía seca plano LH. Desmontaje platinas superiores e inferiores Pylon LH. Desmontaje tapas de acceso superior e inferior Pylon LH. Desmontaje tapas de acceso inferior Pylon RH."
+    },
+    {
+      "orden": 19,
+      "fecha": "05/05/2026",
+      "avancePct": 14.2,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 20,
+      "npDia": 1,
+      "hhDia": 16,
+      "actividades": "Inicio desmontaje platinas superiores e inferiores Pylon RH. Desmontaje tapas de acceso superior Pylon RH. Continuación desmontaje tapas de acceso bahía seca plano RH."
+    },
+    {
+      "orden": 20,
+      "fecha": "06/05/2026",
+      "avancePct": 14.3,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 20,
+      "npDia": 4,
+      "hhDia": 32,
+      "actividades": "Desmontaje platinas superiores e inferiores Pylon RH. Desmontaje tapa de acceso superior Pylon RH. Desmontaje tapas de acceso Bahía Seca RH y LH. Desmontaje Flaps LH y RH."
+    },
+    {
+      "orden": 21,
+      "fecha": "07/05/2026",
+      "avancePct": 14.3,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 20,
+      "npDia": 0,
+      "hhDia": 16,
+      "actividades": "Clasificación de instrumentos para Reparación y Calibración — HSI RH, Indicator DME RH, Fan Speed IND, Reloj Digital Piloto."
+    },
+    {
+      "orden": 22,
+      "fecha": "08/05/2026",
+      "avancePct": 14.3,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 20,
+      "npDia": 0,
+      "hhDia": 8,
+      "actividades": "Limpieza externa de la aeronave. Limpieza del alrededor del área de trabajo."
+    },
+    {
+      "orden": 23,
+      "fecha": "11/05/2026",
+      "avancePct": 14.4,
+      "ejecutadasDia": 0,
+      "ejecutadasAcum": 20,
+      "npDia": 3,
+      "hhDia": 24,
+      "actividades": "Desmontaje de las pantallas GTN 750. Chequeo del panel de la Junctions Box. Inicio del desmontaje de la Outflow y Safety"
+    }
+  ],
+  "hardTimeCriticos": [
+    {
+      "componente": "Motor N°1 JT15D-4B · 7,244.8 Hrs",
+      "estado": "EN EXTENSIÓN +150 HRS",
+      "tipo": "rojo"
+    },
+    {
+      "componente": "Motor N°2 JT15D-4B · 7,124.5 Hrs",
+      "estado": "EN EXTENSIÓN +150 HRS",
+      "tipo": "rojo"
+    },
+    {
+      "componente": "Batería Principal RG-380E/44",
+      "estado": "REEMPLAZO REQUERIDO",
+      "tipo": "rojo"
+    },
+    {
+      "componente": "Transponder TCAS",
+      "estado": "FALLA ACTIVA",
+      "tipo": "rojo"
+    },
+    {
+      "componente": "GTN 750",
+      "estado": "ACTUALIZACIÓN PEND.",
+      "tipo": "ambar"
+    }
+  ],
+  "requerimientosCriticos": [
+    {
+      "numero": 1,
+      "descripcion": "Main Wheel Assembly",
+      "partNumber": "40-202",
+      "cantidad": 2,
+      "numSolicitud": "N°061",
+      "fechaSolicitud": "01/05/2025",
+      "proveedor": "PROV. LUABED",
+      "estatus": "Sin confirmación"
+    },
+    {
+      "numero": 2,
+      "descripcion": "Engine LH and RH (JT15D-4B)",
+      "partNumber": "9912121-1",
+      "cantidad": 2,
+      "numSolicitud": "N°019",
+      "fechaSolicitud": "04/02/2025",
+      "proveedor": "JWPB",
+      "estatus": "No ha llegado"
+    },
+    {
+      "numero": 3,
+      "descripcion": "Static Converter",
+      "partNumber": "SC-841A",
+      "cantidad": 1,
+      "numSolicitud": "N°169",
+      "fechaSolicitud": "26/11/2025",
+      "proveedor": "—",
+      "estatus": "Sin confirmación"
+    }
+  ],
+  "itemsRequerimiento": [
+    {
+      "numero": 1,
+      "descripcion": "Válvula de presurización cabina",
+      "partNumber": "6880016-1",
+      "estado": "completo",
+      "solicitadas": 1,
+      "recibidas": 1,
+      "faltantes": 0
+    },
+    {
+      "numero": 2,
+      "descripcion": "Filtro aceite Motor N°1",
+      "partNumber": "FO-1248",
+      "estado": "completo",
+      "solicitadas": 1,
+      "recibidas": 1,
+      "faltantes": 0
+    },
+    {
+      "numero": 3,
+      "descripcion": "Filtro aceite Motor N°2",
+      "partNumber": "FO-1248",
+      "estado": "completo",
+      "solicitadas": 1,
+      "recibidas": 1,
+      "faltantes": 0
+    },
+    {
+      "numero": 4,
+      "descripcion": "Sello tren de aterrizaje principal (kit)",
+      "partNumber": "MS-2219-KIT",
+      "estado": "parcial",
+      "solicitadas": 2,
+      "recibidas": 1,
+      "faltantes": 1
+    },
+    {
+      "numero": 5,
+      "descripcion": "Batería principal RG-380E/44",
+      "partNumber": "RG-380E/44",
+      "estado": "pendiente",
+      "solicitadas": 1,
+      "recibidas": 0,
+      "faltantes": 1
+    },
+    {
+      "numero": 6,
+      "descripcion": "Filtro hidráulico (retorno)",
+      "partNumber": "HF-3017",
+      "estado": "completo",
+      "solicitadas": 2,
+      "recibidas": 2,
+      "faltantes": 0
+    },
+    {
+      "numero": 7,
+      "descripcion": "Indicador fuel qty Tank 1 y 2",
+      "partNumber": "FQ-422A",
+      "estado": "parcial",
+      "solicitadas": 2,
+      "recibidas": 1,
+      "faltantes": 1
+    },
+    {
+      "numero": 8,
+      "descripcion": "Transponder TCAS II — reemplazo",
+      "partNumber": "TCAS-2000",
+      "estado": "pendiente",
+      "solicitadas": 1,
+      "recibidas": 0,
+      "faltantes": 1
+    },
+    {
+      "numero": 9,
+      "descripcion": "Sellos ducterías aire acondicionado",
+      "partNumber": "AC-SEAL-KIT",
+      "estado": "completo",
+      "solicitadas": 1,
+      "recibidas": 1,
+      "faltantes": 0
+    },
+    {
+      "numero": 10,
+      "descripcion": "Fluid TKS — líquido anti-hielo (5 gal)",
+      "partNumber": "TKS-5G",
+      "estado": "completo",
+      "solicitadas": 3,
+      "recibidas": 3,
+      "faltantes": 0
+    }
+  ],
+  "actaTapiceria": [
+    {
+      "item": "01",
+      "descripcion": "Asientos",
+      "cantidad": "09 EA",
+      "orden": 1
+    },
+    {
+      "item": "02",
+      "descripcion": "Pieza de Tapicería",
+      "cantidad": "44 EA",
+      "orden": 2
+    },
+    {
+      "item": "03",
+      "descripcion": "Mesas",
+      "cantidad": "02 EA",
+      "orden": 3
+    },
+    {
+      "item": "04",
+      "descripcion": "Galley",
+      "cantidad": "01 EA",
+      "orden": 4
+    },
+    {
+      "item": "05",
+      "descripcion": "Alfombra",
+      "cantidad": "46 EA",
+      "orden": 5
+    },
+    {
+      "item": "06",
+      "descripcion": "Paredón",
+      "cantidad": "04 EA",
+      "orden": 6
+    },
+    {
+      "item": "07",
+      "descripcion": "Baño",
+      "cantidad": "01 EA",
+      "orden": 7
+    }
+  ],
+  "comprasLocales": [
+    {
+      "item": "07",
+      "descripcion": "Tripod Jack Nose Gear",
+      "partNumber": "CJMD107-006",
+      "cantidad": "01 UNID",
+      "prioridad": "ALTA",
+      "orden": 1
+    },
+    {
+      "item": "08",
+      "descripcion": "Tripod Jack Main Gear",
+      "partNumber": "CJMD107-007",
+      "cantidad": "02 UNID",
+      "prioridad": "ALTA",
+      "orden": 2
+    },
+    {
+      "item": "09",
+      "descripcion": "Dado Hexagonal 2\" 1/8 pulg.",
+      "partNumber": "N/A",
+      "cantidad": "01 UNID",
+      "prioridad": "MEDIA",
+      "orden": 3
+    },
+    {
+      "item": "10",
+      "descripcion": "Rampilla de Madera",
+      "partNumber": "N/A",
+      "cantidad": "01 UNID",
+      "prioridad": "MEDIA",
+      "orden": 4
+    },
+    {
+      "item": "18",
+      "descripcion": "Jack Pads Kit",
+      "partNumber": "5520151-2",
+      "cantidad": "01 KIT",
+      "prioridad": "ALTA",
+      "orden": 5
+    },
+    {
+      "item": "19",
+      "descripcion": "Jack Adapter",
+      "partNumber": "CJMD207-003",
+      "cantidad": "01 UNID",
+      "prioridad": "ALTA",
+      "orden": 6
+    },
+    {
+      "item": "20",
+      "descripcion": "Tail Stand",
+      "partNumber": "02-4007-0000",
+      "cantidad": "01 UNID",
+      "prioridad": "ALTA",
+      "orden": 7
+    },
+    {
+      "item": "18",
+      "descripcion": "Computadora Desktop",
+      "partNumber": "N/A",
+      "cantidad": "01 UNID",
+      "prioridad": "BAJA",
+      "orden": 8
+    },
+    {
+      "item": "19",
+      "descripcion": "Impresora",
+      "partNumber": "N/A",
+      "cantidad": "01 UNID",
+      "prioridad": "BAJA",
+      "orden": 9
+    }
+  ],
+  "tareasNP": [
+    {
+      "orden": 1,
+      "tipo": "Acceso",
+      "fecha": "06/04/2026",
+      "sistema": "Cabina",
+      "descripcion": "Desmontaje de Galley"
+    },
+    {
+      "orden": 2,
+      "tipo": "Acceso",
+      "fecha": "06/04/2026",
+      "sistema": "Cabina",
+      "descripcion": "Desmontaje tapicería compartimiento delantero"
+    },
+    {
+      "orden": 3,
+      "tipo": "Acceso",
+      "fecha": "06/04/2026",
+      "sistema": "Aviónica y Navegación",
+      "descripcion": "Desmontaje tapas acceso componentes eléctricos y navegación"
+    },
+    {
+      "orden": 4,
+      "tipo": "Acceso",
+      "fecha": "09/04/2026",
+      "sistema": "Cabina",
+      "descripcion": "Continuación desmontaje tapicería compartimiento de carga"
+    },
+    {
+      "orden": 5,
+      "tipo": "Acceso",
+      "fecha": "10/04/2026",
+      "sistema": "Cabina",
+      "descripcion": "Desmontaje tapicería Cockpit"
+    },
+    {
+      "orden": 6,
+      "tipo": "Acceso",
+      "fecha": "10/04/2026",
+      "sistema": "Cabina",
+      "descripcion": "Desmontaje asiento copiloto"
+    },
+    {
+      "orden": 7,
+      "tipo": "Acceso",
+      "fecha": "10/04/2026",
+      "sistema": "Controles de Vuelo",
+      "descripcion": "Desmontaje tapas acceso guayas de los elevadores"
+    },
+    {
+      "orden": 8,
+      "tipo": "Acceso",
+      "fecha": "13/04/2026",
+      "sistema": "Presurización / A·C",
+      "descripcion": "Desmontaje tapas acceso ducterías aire acondicionado"
+    },
+    {
+      "orden": 9,
+      "tipo": "Acceso",
+      "fecha": "13/04/2026",
+      "sistema": "Cabina",
+      "descripcion": "Desmontaje asiento piloto"
+    },
+    {
+      "orden": 10,
+      "tipo": "Acceso",
+      "fecha": "13/04/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Desmontaje tapas acceso piso central"
+    },
+    {
+      "orden": 11,
+      "tipo": "Acceso",
+      "fecha": "14/04/2026",
+      "sistema": "Cabina",
+      "descripcion": "Desmontaje tapicería de la puerta"
+    },
+    {
+      "orden": 12,
+      "tipo": "Acceso",
+      "fecha": "22/04/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Desmontaje carenado fuselaje lado derecho (continuación)"
+    },
+    {
+      "orden": 13,
+      "tipo": "Hallazgo",
+      "fecha": "09/04/2026",
+      "sistema": "Motores JT15D-4B (x2)",
+      "descripcion": "Arranque generador Motor N°2 — falla detectada, requiere reinstalación"
+    },
+    {
+      "orden": 14,
+      "tipo": "Hallazgo",
+      "fecha": "20/04/2026",
+      "sistema": "Sistema Eléctrico",
+      "descripcion": "Caja baterías luces emergencia deteriorada — reemplazo requerido"
+    },
+    {
+      "orden": 15,
+      "tipo": "Hallazgo",
+      "fecha": "20/04/2026",
+      "sistema": "Sistema Eléctrico",
+      "descripcion": "Baterías luces emergencia en mal estado — reemplazo inmediato"
+    },
+    {
+      "orden": 16,
+      "tipo": "Hallazgo",
+      "fecha": "21/04/2026",
+      "sistema": "Anti-Hielo (TKS)",
+      "descripcion": "Bomba/filtro sistema TKS — requiere reemplazo piezas internas"
+    },
+    {
+      "orden": 17,
+      "tipo": "Hallazgo",
+      "fecha": "22/04/2026",
+      "sistema": "Sistema Eléctrico",
+      "descripcion": "Batería principal RG-380E/44 — condición fuera de límites"
+    },
+    {
+      "orden": 18,
+      "tipo": "Apoyo",
+      "fecha": "13/04/2026",
+      "sistema": "General",
+      "descripcion": "Limpieza interior aeronave (aspirado)"
+    },
+    {
+      "orden": 19,
+      "tipo": "Apoyo",
+      "fecha": "14/04/2026",
+      "sistema": "General",
+      "descripcion": "Entrega material tapicería Aeroservicios Myra C.A. — Acta N°026"
+    },
+    {
+      "orden": 20,
+      "tipo": "Apoyo",
+      "fecha": "24/04/2026",
+      "sistema": "General",
+      "descripcion": "Limpieza interior aeronave (aspirado)"
+    },
+    {
+      "orden": 21,
+      "tipo": "Apoyo",
+      "fecha": "24/04/2026",
+      "sistema": "General",
+      "descripcion": "Limpieza área de trabajo y rieles de ambos flaps y planos"
+    },
+    {
+      "orden": 22,
+      "tipo": "Hallazgo",
+      "fecha": "27/04/2026",
+      "sistema": "Controles de Vuelo",
+      "descripcion": "05 Jumper (Tierra) superficies de control deterioradas — reemplazo requerido"
+    },
+    {
+      "orden": 23,
+      "tipo": "Apoyo",
+      "fecha": "27/04/2026",
+      "sistema": "General",
+      "descripcion": "Limpieza del piso de la aeronave con alcohol"
+    },
+    {
+      "orden": 24,
+      "tipo": "Apoyo",
+      "fecha": "27/04/2026",
+      "sistema": "General",
+      "descripcion": "Actualización cartelera informativa"
+    },
+    {
+      "orden": 25,
+      "tipo": "Acceso",
+      "fecha": "27/04/2026",
+      "sistema": "Sistema Hidráulico",
+      "descripcion": "Inspección componentes sistema reservorio de frenos y anti-skid"
+    },
+    {
+      "orden": 26,
+      "tipo": "Apoyo",
+      "fecha": "27/04/2026",
+      "sistema": "Controles de Vuelo",
+      "descripcion": "Chequeo operacional sistema del bloqueo de control"
+    },
+    {
+      "orden": 27,
+      "tipo": "Apoyo",
+      "fecha": "28/04/2026",
+      "sistema": "Controles de Vuelo",
+      "descripcion": "Reemplazo 04 Jumper (Tierra) deterioradas — 01 pendiente"
+    },
+    {
+      "orden": 28,
+      "tipo": "Apoyo",
+      "fecha": "28/04/2026",
+      "sistema": "Sistema Hidráulico",
+      "descripcion": "Reemplazo filtro línea de suministro depósito de frenos"
+    },
+    {
+      "orden": 29,
+      "tipo": "Apoyo",
+      "fecha": "28/04/2026",
+      "sistema": "General",
+      "descripcion": "Chequeo operacional de los drenajes de la aeronave"
+    },
+    {
+      "orden": 30,
+      "tipo": "Acceso",
+      "fecha": "29/04/2026",
+      "sistema": "Controles de Vuelo",
+      "descripcion": "Desmontaje tapas de acceso actuadores Speed Brakes"
+    },
+    {
+      "orden": 31,
+      "tipo": "Acceso",
+      "fecha": "29/04/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Inicio desmontaje Flaps externo plano RH"
+    },
+    {
+      "orden": 32,
+      "tipo": "Acceso",
+      "fecha": "29/04/2026",
+      "sistema": "Controles de Vuelo",
+      "descripcion": "Inicio desmontaje Ruder"
+    },
+    {
+      "orden": 33,
+      "tipo": "Acceso",
+      "fecha": "30/04/2026",
+      "sistema": "Controles de Vuelo",
+      "descripcion": "Desmontaje elevador RH"
+    },
+    {
+      "orden": 34,
+      "tipo": "Acceso",
+      "fecha": "30/04/2026",
+      "sistema": "Controles de Vuelo",
+      "descripcion": "Desmontaje Ruder (finalización)"
+    },
+    {
+      "orden": 35,
+      "tipo": "Acceso",
+      "fecha": "04/05/2026",
+      "sistema": "Presurización / A·C",
+      "descripcion": "Desmontaje del Air Cycle Machine"
+    },
+    {
+      "orden": 36,
+      "tipo": "Acceso",
+      "fecha": "04/05/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Desmontaje tapas de acceso bahía seca plano LH"
+    },
+    {
+      "orden": 37,
+      "tipo": "Acceso",
+      "fecha": "05/05/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Inicio desmontaje platinas superiores e inferiores Pylon RH"
+    },
+    {
+      "orden": 38,
+      "tipo": "Acceso",
+      "fecha": "06/05/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Desmontaje platinas superiores e inferiores Pylon RH"
+    },
+    {
+      "orden": 39,
+      "tipo": "Acceso",
+      "fecha": "06/05/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Desmontaje tapa de acceso superior Pylon RH"
+    },
+    {
+      "orden": 40,
+      "tipo": "Acceso",
+      "fecha": "06/05/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Desmontaje tapas de acceso Bahía Seca RH y LH"
+    },
+    {
+      "orden": 41,
+      "tipo": "Acceso",
+      "fecha": "06/05/2026",
+      "sistema": "Estructura y Fuselaje",
+      "descripcion": "Desmontaje Flaps LH y RH"
+    }
+  ]
+}
